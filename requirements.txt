@@ -1,0 +1,28 @@
+# Core media + vision
+numpy
+opencv-python-headless
+imageio-ffmpeg
+scenedetect
+pillow
+scikit-learn
+scipy
+
+# Faces (InsightFace SCRFD + ArcFace ONNX models, run directly with onnxruntime)
+onnxruntime-gpu
+
+# Speech
+faster-whisper
+soundfile
+librosa
+pyloudnorm
+praat-parselmouth
+
+# CUDA runtime DLLs for onnxruntime-gpu / CTranslate2 on Windows
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+
+# Local LLM access (Ollama HTTP API) + web app
+httpx
+fastapi
+uvicorn
+python-multipart

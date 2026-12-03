@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+runs/
+uploads/
+eval/results/
+eval/cache/
+# The example episodes and strategist notes are internal material: never commit them.
+microdrama-review-examples/
+*.mp4
+*.mov
+*.wav
